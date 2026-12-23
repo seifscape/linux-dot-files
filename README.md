@@ -131,7 +131,7 @@ Edit a shared file on the Mac and push it. The next `chezmoi update` on each ser
 | **Shell** | `.aliases` · `.functions` · `.exports` · `.zsh_bindings` |
 | **Terminal** | Ghostty `config` · `.tmux.conf` · `tmux.reset.conf` · `starship.toml` |
 | **Editor** | the whole `~/.config/nvim` directory (LazyVim) |
-| **Tools** | atuin · btop · delta · gh-dash · fastfetch · `dev-updates.sh` |
+| **Tools** | atuin · btop · delta · diffnav · gh-dash · fastfetch · `dev-updates.sh` |
 | **Git** | `.gitignore_global` |
 
 ### Upstream (replaces the Mac's manual clones)
@@ -187,7 +187,7 @@ The same pins as the Mac, with three differences: `ruby` and `tuist` are left ou
 sheldon   starship  zoxide    atuin     fzf       eza       bat
 delta     fd        ripgrep   jq        btop      duf       dust
 procs     tealdeer  superfile fastfetch neovim    lazygit   gh
-claude    lazydocker
+claude    lazydocker          diffnav
 ```
 
 **From pacman / apt:** `zsh` `tmux` `git` `curl` `wget` `tree` `ncdu` `base-devel` / `build-essential`, plus JetBrains Mono Nerd Font, the Mac's Ghostty font, for a local terminal (over SSH the Mac draws the fonts): `ttf-jetbrains-mono-nerd` from pacman on Arch, and the [nerd-fonts release](https://github.com/ryanoasis/nerd-fonts/releases) into `~/.local/share/fonts` on the Pi
